@@ -2,7 +2,7 @@
  select Employee.name 
  from Employee
  
- join (select managerId, count(id) as totalCount
+ join (select managerId,id, count(id) as totalCount
  from Employee
  where managerId is not null
  group by managerId ) as sub
