@@ -4,9 +4,12 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        nums.sort()
+        
+        mp={}
 
-        for i in range(1,len(nums)):
-            if nums[i]==nums[i-1]:return True
+        for i in range(len(nums)):
+            if mp.get(nums[i]) != None:return True
+
+            mp[nums[i]]=1
         
         return False
