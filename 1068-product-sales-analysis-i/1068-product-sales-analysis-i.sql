@@ -1,6 +1,6 @@
 # Write your MySQL query statement below
 
-select product_name,year,price 
+select Product.product_name,Sales.year,Sales.price
 from Sales
-left join Product
-On Product.product_id = Sales.product_id;
+inner join Product
+on Sales.product_id = Product.product_id;
