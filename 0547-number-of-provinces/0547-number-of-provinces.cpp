@@ -1,39 +1,49 @@
 class Solution {
+    
 public:
-    void dfs( 
-        unordered_map<int,vector<int>>&mp,
-        vector<bool>&visited,
-        int currVertex
-   ){
-   
-    visited[currVertex]=true;
+    int bfs(unordered_map<int,vector<int>>&mp,int vertex, vector<bool>&visited){
+       
+       deque<int>dq;
+       dq.push_back(vertex);
+       visited[vertex] = true;
 
-    for(int i:mp[currVertex]){
-        if(!visited[i]){
-            dfs(mp,visited,i);
-        }
-    }
-   }
-    int findCircleNum(vector<vector<int>>& isConnected) {
-      unordered_map<int,vector<int>>mp;
+       while(!dq.empty()){
+        int currVertex = dq.front();
+        dq.pop_front();
 
-      for(int i=0; i<isConnected.size();i++){
-        for(int j=0;j<isConnected.size();j++){
-            if(i!=j && isConnected[i][j]){
-                mp[i].push_back(j);
-                mp[j].push_back(i);
+        for(int i:mp[currVertex]){
+            if(!visited[i]){
+                visited[i]=true;
+                dq.push_back(i);
             }
         }
-      }
-     
-     vector<bool>visited(isConnected.size(),false);
-     int provincesCount=0;
-     for(int i=0;i<isConnected.size();i++){
-        if(!visited[i]){
-            dfs(mp,visited,i);
-            provincesCount++;
         }
+        return 1;
+       
      }
-    return provincesCount;
-    }
+    
+    int findCircleNum(vector<vector<int>>& isConnected) {
+        int n=isConnected.size();
+        unordered_map<int,vector<int>>mp;
+
+        for(int i=0; i<n;i++){
+          for(int j=0; j<n;j++){
+            if(isConnected[i][j]){
+                mp[i+1].push_back(j+1);
+                mp[j+1].push_back(i+1);
+            }
+          }
+        }
+
+        vector<bool>visited(n+1,false);
+        int ans=0;
+
+        for(int i=1;i<=n;i++){
+          if(visited[i])continue;
+          ans += bfs(mp,i,visited);
+        }
+
+        return ans;
+    
+}
 };
