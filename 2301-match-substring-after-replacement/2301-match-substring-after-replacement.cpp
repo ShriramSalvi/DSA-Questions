@@ -1,0 +1,30 @@
+class Solution {
+public:
+    bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
+         
+         int n=s.length();
+         int m = sub.length();
+
+         unordered_map<char,unordered_set<char>>mp;
+         
+         for(auto it:mappings)mp[it[0]].insert(it[1]);
+         
+
+         for(int i=0; i<=(n-m);i++){
+
+            bool flag = true;
+
+            for(int j=0; j<m;j++){
+                if(s[i+j]==sub[j])continue;
+                else if(mp[sub[j]].contains(s[i+j]))continue;
+                else {
+                    flag = false;
+                    break;
+                }
+            }
+            if(flag)return true;
+         }
+
+         return false;
+    }
+};
