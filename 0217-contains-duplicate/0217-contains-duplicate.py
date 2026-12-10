@@ -4,12 +4,8 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        
-        mp={}
+        st = set(nums)
 
-        for i in range(len(nums)):
-            if mp.get(nums[i]) != None:return True
+        ans = (len(nums)==len(st))
 
-            mp[nums[i]]=1
-        
-        return False
+        return not ans
