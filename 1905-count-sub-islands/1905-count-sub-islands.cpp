@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<vector<int>>directions = {{1,0},{-1,0},{0,-1},{0,1}};
     int bfs(vector<vector<int>>& grid1,vector<vector<int>>& grid2,int row,int col){
-        if(grid1[row][col]==0)return 0;
+        // if(grid1[row][col]==0)return 0;
         int m = grid1.size();
         int n = grid1[0].size();
         deque<pair<int,int>>dq;
