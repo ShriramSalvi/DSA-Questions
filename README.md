@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0486-predict-the-winner) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0594-longest-harmonious-subsequence](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0594-longest-harmonious-subsequence) |
+| [0622-design-circular-queue](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0881-boats-to-save-people) |
@@ -520,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0206-reverse-linked-list) |
+| [0622-design-circular-queue](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Floyd's Cycle Finding Algorithm
@@ -534,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0239-sliding-window-maximum) |
+| [0622-design-circular-queue](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0622-design-circular-queue) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -722,6 +725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0622-design-circular-queue) |
 | [2336-smallest-number-in-infinite-set](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2336-smallest-number-in-infinite-set) |
 ## Ordered Set
 |  |
