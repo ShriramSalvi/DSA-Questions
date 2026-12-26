@@ -1,21 +1,21 @@
 class Solution {
 public:
-    bool helper(int n,int &t){
+    int getProduct(int n){
+        int product = 1;
 
-        int product=1;
-
-        while(n){
-            int digit = n%10;
+        while(n != 0){
+            product*= (n%10);
+            if(product == 0)return 0;
             n/=10;
-            product*=digit;
         }
-
-        return product%t == 0;
+        return product;
     }
     int smallestNumber(int n, int t) {
-        
-        while(!helper(n,t))n+=1;
+       if(n<=t)return t;
+       
+       while(getProduct(n)%t != 0)n++;
 
-        return n;
+       return n;
+
     }
 };
