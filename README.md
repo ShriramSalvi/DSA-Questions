@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1775-equal-sum-arrays-with-minimum-number-of-operations](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1775-equal-sum-arrays-with-minimum-number-of-operations) |
 | [1980-find-unique-binary-string](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1980-find-unique-binary-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2094-finding-3-digit-even-numbers) |
+| [2121-intervals-between-identical-elements](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2121-intervals-between-identical-elements) |
 | [2295-replace-elements-in-an-array](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2301-match-substring-after-replacement) |
 | [2336-smallest-number-in-infinite-set](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2336-smallest-number-in-infinite-set) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2104-sum-of-subarray-ranges) |
+| [2121-intervals-between-identical-elements](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2301-match-substring-after-replacement) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [2121-intervals-between-identical-elements](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2256-minimum-average-difference) |
 | [2615-sum-of-distances](https://github.com/ShriramSalvi/DSA-Questions/tree/master/2615-sum-of-distances) |
 | [3719-longest-balanced-subarray-i](https://github.com/ShriramSalvi/DSA-Questions/tree/master/3719-longest-balanced-subarray-i) |
