@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0078-subsets) |
+| [0137-single-number-ii](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0078-subsets) |
+| [0137-single-number-ii](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0191-number-of-1-bits) |
 | [0672-bulb-switcher-ii](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0868-binary-gap](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0868-binary-gap) |
