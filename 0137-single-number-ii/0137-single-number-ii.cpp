@@ -14,6 +14,7 @@ public:
 
         for(int i=0; i<32;i++){
             int reminder = bitTracker[i]%3;
+            if(reminder==0)continue;
             ans += reminder*(pow(2,i));
         }
         
