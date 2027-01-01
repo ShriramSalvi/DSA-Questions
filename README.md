@@ -637,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/ShriramSalvi/DSA-Questions/tree/master/1631-path-with-minimum-effort) |
 ## Tree
@@ -817,4 +818,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ShriramSalvi/DSA-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ShriramSalvi/DSA-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
